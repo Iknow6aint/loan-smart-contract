@@ -1,0 +1,15 @@
+[workspace]
+members = ["contracts/lending_pool"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["lending-pool-team"]
+
+[workspace.dependencies]
+soroban-sdk = "22.0.0"
+
+[profile.release]
+overflow-checks = true
